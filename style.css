@@ -1,0 +1,763 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    background-image: url("images/background.png");
+}
+
+/* Header */
+
+header{
+    background:#0d47a1;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:70px;
+    margin-right:15px;
+}
+
+.logo h1{
+    font-size:35px;
+}
+
+.logo p{
+    color:#ddd;
+}
+
+.contact{
+    text-align:right;
+}
+
+/* Navigation */
+
+nav{
+    background:#1565c0;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Hero */
+
+.hero{
+    height:500px;
+    background:url("images/banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+}
+
+.hero-text{
+    width:50%;
+    margin-left:70px;
+    color:white;
+}
+
+.hero-text h2{
+    font-size:55px;
+}
+
+.hero-text p{
+    font-size:20px;
+    margin:25px 0;
+}
+
+.btn{
+    background:#ff9800;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#e65100;
+}
+
+/* Sections */
+
+section{
+    padding:60px;
+}
+
+section h2{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:40px;
+}
+
+/* Cards */
+
+.cards{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:23%;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+/* Academics */
+
+.academics{
+    background:#e3f2fd;
+    text-align:center;
+}
+
+.academic-box{
+    display:inline-block;
+    width:28%;
+    background:white;
+    margin:15px;
+    padding:25px;
+    border-radius:10px;
+}
+
+/* Gallery */
+
+.gallery-images{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.gallery-images img{
+    width:24%;
+    height:220px;
+    border-radius:10px;
+    transition:.4s;
+}
+
+.gallery-images img:hover{
+    transform:scale(1.05);
+}
+
+/* Contact */
+
+.contact-section{
+    background:white;
+}
+
+form{
+    width:60%;
+    margin:auto;
+}
+
+input,textarea{
+    width:100%;
+    padding:15px;
+    margin:15px 0;
+    border:1px solid gray;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#1565c0;
+    color:white;
+    border:none;
+    font-size:18px;
+}
+
+button:hover{
+    background:#0d47a1;
+}
+
+/* Footer */
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+/* About Page */
+
+.page-banner{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:70px;
+}
+
+.about-page{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:60px;
+}
+
+.about-image img{
+    width:500px;
+    border-radius:10px;
+}
+
+.about-text{
+    line-height:1.8;
+}
+
+.vision{
+    display:flex;
+    justify-content:space-around;
+    background:#e3f2fd;
+    padding:60px;
+}
+
+.vision-box{
+    width:45%;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+}
+
+.principal{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:60px;
+}
+
+.principal img{
+    width:280px;
+    border-radius:10px;
+}
+
+.why{
+    background:#f5f5f5;
+    padding:60px;
+}
+/* Academics Page */
+
+.academic-section{
+    padding:60px;
+}
+
+.academic-grid{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.academic-card{
+    width:30%;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+.academic-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.academic-card h3{
+    margin:15px 0;
+    color:#0d47a1;
+}
+
+.academic-card p{
+    padding:0 15px 20px;
+    line-height:1.6;
+}
+
+.subjects{
+    background:#f0f8ff;
+    padding:60px;
+}
+
+.subjects table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.subjects th,
+.subjects td{
+    border:1px solid #ccc;
+    padding:15px;
+    text-align:left;
+}
+
+.subjects th{
+    background:#1565c0;
+    color:white;
+}
+
+.features{
+    padding:60px;
+}
+/* Admissions Page */
+
+.admission-process,
+.documents,
+.fee-structure,
+.admission-form{
+    padding:60px;
+}
+
+.steps{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.step{
+    width:30%;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.step h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+
+.documents{
+    background:#f5f5f5;
+}
+
+.documents ul{
+    width:60%;
+    margin:auto;
+    line-height:2;
+    font-size:18px;
+}
+
+.fee-structure table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.fee-structure th,
+.fee-structure td{
+    border:1px solid #ccc;
+    padding:15px;
+    text-align:center;
+}
+
+.fee-structure th{
+    background:#1565c0;
+    color:white;
+}
+
+.admission-form{
+    background:#eaf4ff;
+}
+
+.admission-form form{
+    width:60%;
+    margin:auto;
+}
+
+.admission-form input,
+.admission-form textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.admission-form button{
+    width:100%;
+    padding:15px;
+    background:#1565c0;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.admission-form button:hover{
+    background:#0d47a1;
+}
+/* Faculty Page */
+
+.principal-section{
+    padding:60px;
+    background:#f5f5f5;
+    text-align:center;
+}
+
+.principal-card{
+    width:60%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.principal-card img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+.principal-card h2{
+    color:#0d47a1;
+}
+
+.principal-card h4{
+    color:#ff9800;
+    margin:10px 0;
+}
+
+.faculty-section{
+    padding:60px;
+}
+
+.faculty-grid{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.teacher{
+    width:30%;
+    background:white;
+    text-align:center;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.teacher img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.teacher h3{
+    margin-top:15px;
+    color:#1565c0;
+}
+
+.teacher p{
+    margin-bottom:20px;
+}
+
+.departments{
+    background:#e3f2fd;
+    padding:60px;
+}
+
+.department-box{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.dept{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 10px rgba(0,0,0,.15);
+}
+
+.dept h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+/* Gallery Page */
+
+.gallery-page{
+    padding:60px;
+}
+
+.gallery-page h2{
+    text-align:center;
+    color:#1565c0;
+    margin-bottom:40px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.gallery-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    transition:.4s;
+}
+
+.gallery-card:hover{
+    transform:translateY(-10px);
+}
+
+.gallery-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.gallery-card:hover img{
+    transform:scale(1.1);
+}
+
+.gallery-card h3{
+    padding:15px;
+    text-align:center;
+    color:#1565c0;
+}
+/* Contact Page */
+
+.contact-page{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    padding:60px;
+}
+
+.contact-box{
+    width:40%;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.contact-box p{
+    margin:20px 0;
+    line-height:1.8;
+}
+
+.contact-form{
+    width:55%;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:15px;
+    background:#1565c0;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#0d47a1;
+}
+
+.map{
+    padding:60px;
+    background:#f5f5f5;
+}
+
+.map h2{
+    text-align:center;
+    color:#1565c0;
+    margin-bottom:30px;
+}
+
+.map-box{
+    height:350px;
+    background:#ddd;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    border-radius:10px;
+}
+/* Facilities */
+
+.facility-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    padding:60px;
+}
+
+.facility-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.facility-card:hover{
+    transform:translateY(-10px);
+}
+
+.facility-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.facility-card h2{
+    color:#1565c0;
+    padding:15px;
+}
+
+.facility-card p{
+    padding:0 15px 20px;
+    line-height:1.7;
+}
+
+.highlight{
+    background:#e3f2fd;
+    padding:60px;
+}
+
+.highlight h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0d47a1;
+}
+
+.highlight-box{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.highlight-box div{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+    font-size:22px;
+    font-weight:bold;
+    box-shadow:0 5px 10px rgba(0,0,0,.15);
+}
+.stats{
+display:flex;
+justify-content:space-around;
+background:#1565c0;
+color:white;
+padding:60px;
+text-align:center;
+}
+
+.stat h2{
+font-size:55px;
+}
+
+.stat p{
+font-size:22px;
+}
+.map-section{
+    width:90%;
+    margin:40px auto;
+    text-align:center;
+}
+
+.map-section h2{
+    color:#003366;
+    margin-bottom:20px;
+}
+
+.map-section iframe{
+    width:100%;
+    height:450px;
+    border:none;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+.falling-marquee{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:1;
+}
+
+.falling-marquee marquee{
+    width:100%;
+    height:100%;
+}
+
+.text{
+    font-size:30px;
+    font-weight:bold;
+    color:rgba(113, 7, 7, 0.18);   /* Light watermark effect */
+    text-align:center;
+    margin:40px 0;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+.hero-text {
+    margin-left: 250px;
+}
